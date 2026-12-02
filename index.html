@@ -9,7 +9,7 @@ Select TWO Additional Features to Add
 [ no ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
-[ no ] Feature 5 - Use <details> and <summary>
+[ yes ] Feature 5 - Use <details> and <summary>
 -->
 
 
@@ -27,16 +27,47 @@ Select TWO Additional Features to Add
       padding: 10px;
       border: 1px solid #ccc;
       margin-top: 10px;
-      background-color: #49be84;
+      background-image: linear-gradient(rgb(104, 211, 184), rgb(187, 22, 202))
+    }
+    
+    .spartacus-info {
+      font-size: 1.2em;
+      padding: 10px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      background-image: linear-gradient(rgb(104, 211, 152), rgb(202, 103, 22))
     }
 
     .Shostakovich-info {
       font-size: 1.2em;
-      color: #a823c9;
       padding: 10px;
       border: 1px solid #ccc;
       margin-top: 10px;
-      background-color: #e6b329;
+      background-image: linear-gradient(darkgoldenrod, rgb(187, 22, 202));
+    }
+
+    .holst-info {
+      font-size: 1.2em;
+      padding: 10px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      background-image: linear-gradient(rgb(212, 132, 40), rgb(187, 22, 202))
+    }
+
+    .mozart-info {
+      font-size: 1.2em;
+      color: white;
+      padding: 10px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      background-image: linear-gradient(rgb(53, 32, 9), rgb(187, 22, 202))
+    }
+    .strauss-info {
+      font-size: 1.2em;
+      padding: 10px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      background-image: linear-gradient(rgb(55, 52, 221), rgb(255, 255, 255))
     }
     body, html {
       background-color: rgb(173, 224, 213);
@@ -49,7 +80,8 @@ Select TWO Additional Features to Add
 
   <p>The Winter Semi-Annual takes place January 13 and 14, 2027, featuring Senior Chorus and the Philharmonic Orchestra. <br>
     
-<ol>
+    <h3>We are playing:</h3>
+<ol id="program">
       <li id="shostakovich">Shostakovich - Festive Overture</li>
       <li id="khachaturian">Khachaturian - Spartacus Ballet Suite No. 2 <br>
             - Adagio of Spartacus and Phrygia <br>
@@ -63,7 +95,9 @@ Select TWO Additional Features to Add
             - Credo <br>
             - Sanctus <br>
             - Benedictus <br>
-            - Agnus Dei
+            - Agnus Dei </li>
+      <li id="strauss">Strauss - Thunder and Lightning Polka</li>
+      
 
       </li>
     </ol>
@@ -85,7 +119,7 @@ Select TWO Additional Features to Add
     <summary>Suite No. 2 from the Ballet <i>Spartacus</i></summary>
       <table>
         <tr>
-          <td class="spartacus-info"><i>Spartacus</i> is a ballet about the 1st-century BCE Roman slave revolt. The first and most famous movement, <i>Adagio of Spartacus and Phrygia</i>, is a moment of love between the two of them that is often used in TV shows and movies. The second movement, broken up into 3 sections, first shows the Roman slave traders entering a market with bold brass and insistent percussion. The excitement of the first section dies down and transitions to a slow, sensuous clarinet melody, depicting a dance of a Roman Courtesan, hence the movement name. The 3rd section of the 1st movement brings back the excitement, infusing the lively Roman dance with hints of Khachaturian's Armenian vitality that he often infuses into his pieces. The 3rd movement starts with a bold entrance of Spartacus</td>
+          <td class="spartacus-info"><i>Spartacus</i> is a ballet about the 1st-century BCE Roman slave revolt. The first and most famous movement, <i>Adagio of Spartacus and Phrygia</i>, is a moment of love between the two of them that is often used in TV shows and movies. The second movement, broken up into 3 sections, first shows the Roman slave traders entering a market with bold brass and insistent percussion. The excitement of the first section dies down and transitions to a slow, sensuous clarinet melody, depicting a dance of a Roman Courtesan. The 3rd section brings back the excitement, infusing the lively Roman dance with hints of Khachaturian's Armenian vitality that he often infuses into his pieces. The 3rd movement starts with a bold entrance of Spartacus, then it dives into an argument between Spartacus and his rebel crew. The last movement is another dance, this time of Pirates.</td>
         </tr>
       </table>
   </details>
@@ -97,6 +131,26 @@ Select TWO Additional Features to Add
         <td><div class="holst-info">This piece was composed in 1921, and is a short ballet that depicts moths being drawn to a flame. The most beautiful one, Folia, initially disregards the flame and carries on with her day, but is eventually drawn to it. She gets too close and gets burned in the process, and the end of the piece shows the flame being snuffed out.</div></td>
       </tr>
     </table>
-</details></p>
+</details>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyambqN1kBqszVfsDZnRTct-VHTqyEyrVHI2uFacls-Q&s=10" width="150" >
+<details>
+  <summary>Missa solemnis in C major - Mozart</summary>
+    <table>
+      <tr>
+        <td><div class="mozart-info">This piece was composed in 1780, and is a mass that is often performed in Catholic churches. The Kyrie is a prayer for mercy, the Gloria is a hymn of praise, the Credo is a statement of faith, the Sanctus is a hymn of praise, the Benedictus is a blessing, and the Agnus Dei is a prayer for peace.</div></td>
+      </tr>
+    </table>
+</details>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxmbRBMnY7FYvYT_5ppeF9PnuTXBeSMNU0bKP25MWlig&s=10" width="250">
+<details>
+  <summary>Thunder and Lightning Polka - Strauss</summary>
+    <table>
+      <tr>
+        <td><div class="strauss-info">This piece was composed in 1868, and is a polka that depicts a thunderstorm. The piece with subtle timpani rolls depicting the thunder,then it alternates between sudden cymbal crashes and bass drum strikes to show the thunder and lightning.</div></td>
+      </tr>
+    </table>
+</details>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQAptkziH-XFXmV8vlffhBGHdMcocBHMksOxnGbQS9LA&s=10" width="250">
+<h1>Hope to see you there!</h1></p>
 </body>
 </html>
